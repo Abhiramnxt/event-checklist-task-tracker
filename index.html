@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Checklist & Task Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-clipboard-check"></i>
+            Event Task Tracker
+        </div>
+
+        <button id="darkModeBtn">
+            <i class="fas fa-moon"></i>
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>Event Checklist & Task Tracker</h1>
+
+            <p>
+                Manage event tasks, track progress,
+                organize schedules, and complete events
+                without missing important activities.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Dashboard -->
+
+    <section class="dashboard">
+
+        <h2>Dashboard</h2>
+
+        <div class="dashboard-cards">
+
+            <div class="card">
+                <i class="fas fa-list"></i>
+                <h3 id="totalTasks">0</h3>
+                <p>Total Tasks</p>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-clock"></i>
+                <h3 id="pendingTasks">0</h3>
+                <p>Pending</p>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-check-circle"></i>
+                <h3 id="completedTasks">0</h3>
+                <p>Completed</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Search -->
+
+    <section class="search-section">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search Tasks..."
+        >
+
+    </section>
+
+    <!-- Task Form -->
+
+    <section class="task-form-section">
+
+        <h2>Add Event Task</h2>
+
+        <form id="taskForm">
+
+            <input
+                type="text"
+                id="eventName"
+                placeholder="Event Name"
+                required
+            >
+
+            <input
+                type="text"
+                id="taskName"
+                placeholder="Task Name"
+                required
+            >
+
+            <input
+                type="date"
+                id="dueDate"
+                required
+            >
+
+            <select id="priority">
+
+                <option>High</option>
+                <option>Medium</option>
+                <option>Low</option>
+
+            </select>
+
+            <button type="submit">
+                Add Task
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- Progress -->
+
+    <section>
+
+        <h2>Task Progress</h2>
+
+        <div class="progress-container">
+
+            <div id="progressBar"></div>
+
+        </div>
+
+    </section>
+
+    <!-- Task Records -->
+
+    <section>
+
+        <h2>Task Records</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>Event</th>
+                    <th>Task</th>
+                    <th>Due Date</th>
+                    <th>Priority</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+
+            </thead>
+
+            <tbody id="taskTableBody">
+
+            </tbody>
+
+        </table>
+
+    </section>
+
+    <!-- Quick Checklist -->
+
+    <section>
+
+        <h2>Common Event Checklist</h2>
+
+        <div class="checklist-grid">
+
+            <div class="check-card">
+                Decoration Setup
+            </div>
+
+            <div class="check-card">
+                Sound System
+            </div>
+
+            <div class="check-card">
+                Food Arrangement
+            </div>
+
+            <div class="check-card">
+                Photography Team
+            </div>
+
+            <div class="check-card">
+                Transport Setup
+            </div>
+
+            <div class="check-card">
+                Stage Arrangement
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+
+    <section>
+
+        <h2>Contact</h2>
+
+        <form id="contactForm">
+
+            <input
+                type="text"
+                placeholder="Your Name"
+                required
+            >
+
+            <input
+                type="email"
+                placeholder="Your Email"
+                required
+            >
+
+            <textarea
+                placeholder="Message"
+                required
+            ></textarea>
+
+            <button type="submit">
+                Send Message
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <h3>Event Checklist & Task Tracker</h3>
+
+        <p>
+            Plan Better • Track Faster • Execute Successfully
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
